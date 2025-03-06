@@ -1,0 +1,24 @@
+| **ID**   | **Requisito Funcional** | **Descripción** |
+|---------|---------------------|----------------|
+| RF01 | Registro de Candidato | El sistema debe permitir a un candidato registrarse con nombre, correo y contraseña. Se debe enviar un correo de verificación tras el registro. Si el correo ya está registrado, se debe mostrar un mensaje de error. |
+| RF02 | Registro de Empresa | Las empresas deben registrarse con razón social, sector, ubicación y datos de contacto. La cuenta de empresa debe ser aprobada por un administrador antes de publicar ofertas. |
+| RF03 | Inicio de Sesión | Los usuarios deben poder iniciar sesión con correo y contraseña. Se debe mostrar un mensaje de error si las credenciales son incorrectas. Debe existir la opción de "Recordar sesión". |
+| RF04 | Recuperación de Contraseña | Un usuario debe poder solicitar el restablecimiento de contraseña ingresando su correo. Se debe enviar un enlace de recuperación a su correo electrónico. |
+| RF05 | Creación de Perfil de Empresa | Las empresas deben poder agregar logo, descripción y redes sociales. Los perfiles de empresa deben poder ser editados en cualquier momento. |
+| RF06 | Creación de Perfil de Candidato | Los candidatos deben poder agregar educación, experiencia y habilidades. Los perfiles deben incluir una foto opcional. |
+| RF07 | Subir Currículum | Los candidatos deben poder subir un currículum en formato PDF. Si el archivo no es válido, debe mostrarse un mensaje de error. |
+| RF08 | Publicación de Oferta de Empleo | Las empresas deben poder crear nuevas ofertas con título, descripción, requisitos, salario y ubicación. Una oferta debe pasar por un proceso de revisión automática antes de publicarse. El sistema debe enviar una notificación a la empresa cuando su oferta sea aprobada o rechazada. |
+| RF09 | Edición de Oferta de Empleo | Las empresas deben poder modificar sus ofertas de empleo mientras estén activas. Si modifican información crítica (salario, título), la oferta debe pasar nuevamente a revisión. |
+| RF10 | Eliminación de Oferta de Empleo | Una empresa debe poder eliminar una oferta y dejar de recibir postulaciones. Si la oferta ya tiene postulaciones, debe solicitar confirmación antes de eliminarla. |
+| RF11 | Postulación a una Oferta | Los candidatos deben poder postularse a las ofertas de empleo activas. Si un candidato ya ha aplicado a una oferta, no debe poder volver a hacerlo. Si no tiene un currículum cargado, debe mostrarse un mensaje de advertencia. |
+| RF12 | Visualización de Postulaciones (para empresas) | Las empresas deben poder ver una lista de postulantes con sus currículums. Debe existir la opción de filtrar candidatos por experiencia, ubicación y habilidades. Las empresas deben poder descargar la información de los postulantes en formato CSV. |
+| RF13 | Cambio de Estado de Postulación | Las empresas deben poder actualizar el estado de una postulación a "En revisión", "Aceptado" o "Rechazado". Si un candidato es rechazado, debe recibir una notificación automática. |
+| RF14 | Sistema de Notificaciones | Los usuarios deben recibir notificaciones sobre cambios en sus postulaciones. Se debe permitir configurar qué notificaciones recibir. |
+| RF15 | Sistema de Mensajería Interna | Empresas y candidatos deben poder enviar y recibir mensajes dentro de la plataforma. Solo pueden iniciar conversación si hay una postulación activa. Los mensajes deben poder incluir archivos adjuntos. |
+| RF16 | Búsqueda de Ofertas de Empleo | Los candidatos deben poder buscar ofertas de empleo usando palabras clave. Se deben incluir filtros por ubicación, salario y tipo de contrato. |
+| RF17 | Filtrado de Candidatos (para empresas) | Las empresas deben poder filtrar candidatos por experiencia, educación y habilidades. Solo los administradores de la empresa deben tener acceso a esta funcionalidad. |
+| RF18 | Gestión de Cuentas de Administrador | Solo el administrador principal debe poder crear otros administradores. Los administradores deben iniciar sesión con doble autenticación (2FA). |
+| RF19 | Control de Seguridad y Privacidad | El sistema debe permitir que los usuarios eliminen su cuenta y datos personales cuando lo deseen. No se debe permitir que terceros accedan a la información de los candidatos sin su consentimiento. |
+| RF20 | Realización de Videoentrevistas | Las empresas deben poder agendar e iniciar entrevistas por video con los candidatos. La entrevista debe permitir compartir pantalla y enviar mensajes de texto. Se debe enviar un recordatorio al candidato 30 minutos antes de la entrevista. |
+| RF21 | Valoración de Empresas por Candidatos | Los candidatos deben poder calificar a la empresa después de una entrevista. La calificación debe ser visible para otros candidatos. |
+| RF22 | Integración con LinkedIn | Los candidatos deben poder importar su perfil de LinkedIn con educación, experiencia y habilidades. La información importada debe ser editable antes de guardarla. |
