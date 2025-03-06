@@ -11,5 +11,5 @@
 | [HU009](https://github.com/migueltovarb/ISWElectiva110202-6/issues/9) | Edición de Oferta de Empleo |
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-6/issues/10)| Eliminación de Oferta de Empleo |
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-6/issues/11)| Postulación a Oferta de Empleo  |
-| [HU012(https://github.com/migueltovarb/ISWElectiva110202-6/issues/12) | Visualización de Postulaciones  |
+| [HU012](https://github.com/migueltovarb/ISWElectiva110202-6/issues/12) | Visualización de Postulaciones  |
 | [HU013](https://github.com/migueltovarb/ISWElectiva110202-6/issues/13)| Cambio de Estado de Postulación  |
