@@ -13,3 +13,13 @@
 | [HU011](https://github.com/migueltovarb/ISWElectiva110202-6/issues/11)| Postulación a Oferta de Empleo  |
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-6/issues/12) | Visualización de Postulaciones  |
 | [HU013](https://github.com/migueltovarb/ISWElectiva110202-6/issues/13)| Cambio de Estado de Postulación  |
+| [HU014](https://github.com/migueltovarb/ISWElectiva110202-6/issues/14) | Sistema de Notificaciones |
+| [HU015](https://github.com/migueltovarb/ISWElectiva110202-6/issues/15) | Sistema de Mensajería Interna |
+| [HU016](https://github.com/migueltovarb/ISWElectiva110202-6/issues/16) | Búsqueda de Ofertas de Empleo |
+| [HU017](https://github.com/migueltovarb/ISWElectiva110202-6/issues/17) | Filtrado de Candidatos para Empresas |
+| [HU018](https://github.com/migueltovarb/ISWElectiva110202-6/issues/18) | Gestión de Cuentas de Administrador |
+| [HU020](https://github.com/migueltovarb/ISWElectiva110202-6/issues/20) | Realización de Videoentrevistas |
+| [HU021](https://github.com/migueltovarb/ISWElectiva110202-6/issues/21) | Valoración de Empresas por Candidatos |
+| [HU022](https://github.com/migueltovarb/ISWElectiva110202-6/issues/22) | Valoración de Candidatos por Empresas |
+| [HU023](https://github.com/migueltovarb/ISWElectiva110202-6/issues/23) | Postulación con Un Solo Clic |
+| [HU024](https://github.com/migueltovarb/ISWElectiva110202-6/issues/24) | Integración con LinkedIn |
