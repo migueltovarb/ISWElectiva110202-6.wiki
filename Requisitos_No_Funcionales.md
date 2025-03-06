@@ -1,4 +1,4 @@
-"| **IDENTIFICACIÓN** | **Requisito no funcional** | **Descripción** |
+echo"| **IDENTIFICACIÓN** | **Requisito no funcional** | **Descripción** |
 |--------------------|----------------------|----------------|
 | **RNF01** | Cifrado de Datos Sensibles | Las contraseñas deben almacenarse con bcrypt o un algoritmo equivalente. <br> Todos los datos de usuario deben ser transmitidos a través de HTTPS con TLS 1.2 o superior. |
 | **RNF02** | Autenticación y Autorización | Implementación de doble autenticación (2FA) para administradores. <br> Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
