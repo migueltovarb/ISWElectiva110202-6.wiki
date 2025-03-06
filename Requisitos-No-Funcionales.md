@@ -1,5 +1,5 @@
-echo"| **IDENTIFICACIÓN** | **Requisito no funcional** | **Descripción** |
-|--------------------|----------------------|----------------|
+| **IDENTIFICACIÓN** | **Requisito no funcional** | **Descripción** |
+|--------------------|--------------------------|----------------|
 | **RNF01** | Cifrado de Datos Sensibles | Las contraseñas deben almacenarse con bcrypt o un algoritmo equivalente. <br> Todos los datos de usuario deben ser transmitidos a través de HTTPS con TLS 1.2 o superior. |
 | **RNF02** | Autenticación y Autorización | Implementación de doble autenticación (2FA) para administradores. <br> Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
 | **RNF03** | Protección Contra Ataques | Se deben implementar firewalls y protección contra ataques DDoS. <br> El sistema debe contar con protección contra inyección SQL, XSS y CSRF. |
@@ -21,4 +21,4 @@ echo"| **IDENTIFICACIÓN** | **Requisito no funcional** | **Descripción** |
 | **RNF19** | Exportación de Datos | Las empresas deben poder exportar listados de postulantes en formato CSV o PDF. |
 | **RNF20** | Código Modular y Documentado | El código debe seguir el principio SOLID y Clean Code. <br> La documentación del código y API debe estar disponible para desarrolladores. |
 | **RNF21** | Monitoreo y Logs | Se deben registrar todas las acciones críticas en logs con almacenamiento seguro. <br> Se deben utilizar herramientas de monitoreo en tiempo real como Prometheus o New Relic. |
-| **RNF22** | Políticas de Actualización | Las actualizaciones deben realizarse en horarios de bajo tráfico y con tiempos de inactividad menores a 5 minutos. <br> Se debe notificar a los usuarios sobre las actualizaciones importantes. |" > Requisitos_No_Funcionales.md
+| **RNF22** | Políticas de Actualización | Las actualizaciones deben realizarse en horarios de bajo tráfico y con tiempos de inactividad menores a 5 minutos. <br> Se debe notificar a los usuarios sobre las actualizaciones importantes. |
