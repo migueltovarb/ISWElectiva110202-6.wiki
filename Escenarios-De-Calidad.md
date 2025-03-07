@@ -1,8 +1,6 @@
 # Requisito No Funcional: RNF01
 
-##  ID: RNF01 | 🛡️ Seguridad | 🔢 Versión: 1.0
-
----
+## 📌 ID: RNF01 | 🛡️ Seguridad | 🔢 Versión: 1.0
 
 ### 📖 Descripción  
 Un atacante intenta acceder a una cuenta de usuario sin autorización.
@@ -22,7 +20,3 @@ Un atacante intenta acceder a una cuenta de usuario sin autorización.
 | **Respuesta**  | **Medida de la Respuesta**  |
 |--------------|---------------------------|
 | El sistema bloquea la cuenta temporalmente y envía una notificación al usuario. | La cuenta permanece bloqueada durante 5 minutos y se genera una alerta en los logs. |
-
----
-
-🔹 **Notas adicionales:** Puedes modificar el diseño en GitHub usando `HTML` dentro del `Markdown` para un mejor estilo si es necesario.
