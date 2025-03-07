@@ -7,6 +7,7 @@
 -- | --
 El sistema bloquea la cuenta temporalmente y envía una notificación al usuario. | La cuenta permanece bloqueada durante 5 minutos y se genera una alerta en los logs.
 
+---
 
 | ID:RNF02 | Escalabilidad | Versión | 1.0 |
 |----------|--------------|---------|-----|
@@ -17,6 +18,7 @@ El sistema bloquea la cuenta temporalmente y envía una notificación al usuario
 -- | --
 Se activa el balanceo de carga y se inician instancias adicionales de servidores en la nube. | La plataforma mantiene una tasa de respuesta inferior a 3 segundos, sin interrupciones en el servicio.
 
+---
 
 | ID:RNF03 | Rendimiento | Versión | 1.0 |
 |----------|------------|---------|-----|
