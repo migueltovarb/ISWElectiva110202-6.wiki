@@ -57,5 +57,5 @@
 | RNF21   | Monitoreo y Logs                    | Se deben registrar todas las acciones críticas en logs con almacenamiento seguro. Se deben utilizar herramientas de monitoreo en tiempo real como Prometheus o New Relic. |
 | RNF22   | Políticas de Actualización          | Las actualizaciones deben realizarse en horarios de bajo tráfico y con tiempos de inactividad menores a 5 minutos. Se debe notificar a los usuarios sobre las actualizaciones importantes. |
 
----
+
 
