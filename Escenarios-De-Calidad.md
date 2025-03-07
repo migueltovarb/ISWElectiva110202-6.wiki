@@ -29,5 +29,38 @@ Se activa el balanceo de carga y se inician instancias adicionales de servidores
 -- | --
 La base de datos optimiza la consulta mediante índices y caching, reduciendo el tiempo de búsqueda. | La búsqueda devuelve resultados en menos de 1.5 segundos.
 
+---
+
+| ID:RNF04 | Disponibilidad | Versión | 1.0 |
+|----------|---------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Un servidor de la plataforma deja de responder. | Un servidor de base de datos o aplicación se cae inesperadamente. | Infraestructura de servidores y balanceo de carga. | Fallo imprevisto en la infraestructura. |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --
+Se activa automáticamente el servidor de respaldo y se redirige el tráfico. | El sistema se recupera en menos de 30 minutos y el impacto en usuarios es menor al 5%.
+
+---
+
+| ID:RNF05 | Usabilidad | Versión | 1.0 |
+|----------|----------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Un nuevo usuario quiere registrarse en la plataforma. | Un usuario intenta registrarse y completar su perfil. | Interfaz de usuario y flujo de registro. | Uso normal en la versión web y móvil. |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --
+El usuario completa el registro en menos de 2 minutos, con retroalimentación en caso de errores. | El 90% de los usuarios logran registrarse sin asistencia y el abandono del proceso es menor al 5%.
+
+---
+
+| ID:RNF06 | Compatibilidad | Versión | 1.0 |
+|----------|---------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Un usuario accede desde un navegador o dispositivo móvil. | El usuario abre la plataforma en **Chrome, Safari y Firefox** desde distintos dispositivos. | Interfaz de usuario y diseño responsivo. | Acceso desde múltiples dispositivos y navegadores. |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --
+La interfaz se adapta automáticamente sin afectar la funcionalidad. | 100% de las funcionalidades operan correctamente en todos los navegadores.
+
 
 
