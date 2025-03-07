@@ -62,5 +62,16 @@ El usuario completa el registro en menos de 2 minutos, con retroalimentación en
 -- | --
 La interfaz se adapta automáticamente sin afectar la funcionalidad. | 100% de las funcionalidades operan correctamente en todos los navegadores.
 
+---
+
+| ID:RNF07 | Mantenimiento | Versión | 1.0 |
+|----------|--------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| El equipo de desarrollo lanza una nueva versión del sistema. | Se despliega una actualización en el sistema en horario de bajo tráfico. | Infraestructura del sistema y base de datos. | Implementación en producción. |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --
+Se activa un modo de mantenimiento y se realiza rollback automático en caso de error. | Tiempo de inactividad no supera los 5 minutos y menos del 1% de los usuarios.
+
 
 
