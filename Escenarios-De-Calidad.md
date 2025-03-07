@@ -1,79 +1,19 @@
-# Escenarios de Calidad
+# Requisito No Funcional: RNF01
 
-Este documento presenta los escenarios de calidad registrados para el proyecto.
+| **ID:** RNF01 | **Seguridad** | **Versión:** 1.0 |
+|--------------|-------------|------------------|
 
-## 📌 Tabla de Escenarios de Calidad
+### Descripción  
+Un atacante intenta acceder a una cuenta de usuario sin autorización.
 
-| **ID** | **Escenario** | **Descripción** | **Criterios de Aceptación** |
-|--------|--------------|----------------|-----------------------------|
-| **1**  | Escenario 1  | Descripción breve del escenario 1. | - Criterio 1<br>- Criterio 2 |
-| **2**  | Escenario 2  | Descripción breve del escenario 2. | - Criterio 1<br>- Criterio 2 |
-| **3**  | Escenario 3  | Descripción breve del escenario 3. | - Criterio 1<br>- Criterio 2 |
-| **4**  | Escenario 4  | Descripción breve del escenario 4. | - Criterio 1<br>- Criterio 2 |
-| **5**  | Escenario 5  | Descripción breve del escenario 5. | - Criterio 1<br>- Criterio 2 |
-| **6**  | Escenario 6  | Descripción breve del escenario 6. | - Criterio 1<br>- Criterio 2 |
+## Detalles del Requisito  
 
-## 📌 Detalles de los Escenarios
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+|-----------|------------|--------------|-------------|
+| Un atacante intenta acceder a una cuenta de usuario sin autorización. | Se realizan 5 intentos fallidos de inicio de sesión en menos de un minuto. | Módulo de autenticación y control de acceso. | Condiciones normales de operación. |
 
-### 🏷️ Escenario 1
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
+## Respuesta del Sistema  
 
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-### 🏷️ Escenario 2
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
-
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-### 🏷️ Escenario 3
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
-
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-### 🏷️ Escenario 4
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
-
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-### 🏷️ Escenario 5
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
-
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-### 🏷️ Escenario 6
-**Descripción:**  
-_(Explica detalladamente el escenario y su importancia en el proyecto)._
-
-**Criterios de Aceptación:**  
-- [ ] Criterio 1  
-- [ ] Criterio 2  
-
----
-
-## 📌 Notas Finales
-Puedes actualizar este documento conforme se definan nuevos escenarios de calidad o se ajusten los existentes.
+| **Respuesta** | **Medida de la Respuesta** |
+|--------------|---------------------------|
+| El sistema bloquea la cuenta temporalmente y envía una notificación al usuario. | La cuenta permanece bloqueada durante 5 minutos y se genera una alerta en los logs. |
