@@ -1,6 +1,6 @@
 # Requisito No Funcional: RNF01
 
-## 📌 ID: RNF01 | 🛡️ Seguridad | 🔢 Versión: 1.0
+##  ID: RNF01 | 🛡️ Seguridad | 🔢 Versión: 1.0
 
 ---
 
