@@ -6,3 +6,12 @@
 **Respuesta** | **Medida de la Respuesta**
 -- | --
 El sistema bloquea la cuenta temporalmente y envía una notificación al usuario. | La cuenta permanece bloqueada durante 5 minutos y se genera una alerta en los logs.
+
+| ID:RNF02 | Escalabilidad | Versión | 1.0 |
+|----------|--------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Aumento inesperado de usuarios accediendo simultáneamente. | 5000 usuarios intentan iniciar sesión y buscar ofertas en menos de un minuto. | Servidores de aplicación y base de datos. | Pico de tráfico inesperado. |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --
+Se activa el balanceo de carga y se inician instancias adicionales de servidores en la nube. | La plataforma mantiene una tasa de respuesta inferior a 3 segundos, sin interrupciones en el servicio.
