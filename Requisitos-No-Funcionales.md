@@ -20,6 +20,7 @@
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
 | RNF03   | Tiempo de Respuesta                | Las páginas deben cargarse en menos de 2 segundos en condiciones normales. Las consultas de búsqueda y filtrado deben devolver resultados en menos de 1.5 segundos. |
+|RNF13 | Optimización de Consultas| Las consultas a la base de datos deben estar optimizadas para evitar cuellos de botella.|
 
 
 ## Disponibilidad
