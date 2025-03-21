@@ -12,7 +12,7 @@ El sistema bloquea la cuenta temporalmente y envía una notificación al usuario
 | ID:RNF02 | Escalabilidad | Versión | 1.0 |
 |----------|--------------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Aumento inesperado de usuarios accediendo simultáneamente. | 5000 usuarios intentan iniciar sesión y buscar ofertas en menos de un minuto. | Servidores de aplicación y base de datos. | Pico de tráfico inesperado. |
+| Aumento inesperado de usuarios accediendo simultáneamente. | 50 usuarios intentan iniciar sesión y buscar ofertas en menos de un minuto. | Servidores de aplicación y base de datos. | Pico de tráfico inesperado. |
 
 **Respuesta** | **Medida de la Respuesta**
 -- | --
