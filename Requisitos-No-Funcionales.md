@@ -4,29 +4,26 @@
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF02   | Autenticación y Autorización        | Implementación de doble autenticación (2FA) para administradores. Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
+| RNF01   | Autenticación y Autorización        | Implementación de doble autenticación (2FA) para administradores. Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
 
 ## Escalabilidad
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF05   | Escalabilidad Horizontal y Vertical | El sistema debe poder agregar más servidores en la nube en caso de aumento de usuarios. La arquitectura debe permitir balanceo de carga para distribuir tráfico. |
+| RNF02   | Escalabilidad Horizontal y Vertical | El sistema debe poder agregar más servidores en la nube en caso de aumento de usuarios. La arquitectura debe permitir balanceo de carga para distribuir tráfico. |
 
 ## Rendimiento
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF08   | Tiempo de Respuesta                | Las páginas deben cargarse en menos de 2 segundos en condiciones normales. Las consultas de búsqueda y filtrado deben devolver resultados en menos de 1.5 segundos. |
-| RNF09   | Manejo de Usuarios Concurrentes     | La plataforma debe soportar 1000 usuarios simultáneos sin degradación. Se debe realizar pruebas de carga para garantizar la estabilidad del sistema. |
-| RNF10   | Uso de CDN                          | Se deben utilizar redes de distribución de contenido (CDN) para cargar imágenes y archivos estáticos más rápido. |
+| RNF03   | Tiempo de Respuesta                | Las páginas deben cargarse en menos de 2 segundos en condiciones normales. Las consultas de búsqueda y filtrado deben devolver resultados en menos de 1.5 segundos. |
+
 
 ## Disponibilidad
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF11   | Uptime del Sistema                 | La plataforma debe tener un 99.5% de disponibilidad en todo momento. En caso de fallos, el sistema debe recuperarse en menos de 30 minutos. |
-| RNF12   | Respaldo y Recuperación            | Se deben realizar backups automáticos diarios de la base de datos. En caso de desastre, la plataforma debe restaurarse en menos de 1 hora. |
-| RNF13   | Tolerancia a Fallos                | Si un servidor falla, otro debe asumir la carga automáticamente. Implementación de redundancia en servidores críticos. |
+| RNF04  | Uptime del Sistema                 | La plataforma debe tener un 99.5% de disponibilidad en todo momento. En caso de fallos, el sistema debe recuperarse en menos de 30 minutos. |
 
 ## Usabilidad
 
