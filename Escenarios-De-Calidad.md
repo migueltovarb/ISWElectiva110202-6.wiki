@@ -73,5 +73,29 @@ La interfaz se adapta automáticamente sin afectar la funcionalidad. | 100% de l
 -- | --
 Se activa un modo de mantenimiento y se realiza rollback automático en caso de error. | Tiempo de inactividad no supera los 5 minutos y menos del 1% de los usuarios.
 
+--
+
+| ID:RNF18 | Integración con LinkedIn | Versión | 1.0 |
+|----------|--------------------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Candidato | Selecciona la opción de importar su perfil desde LinkedIn | Módulo de integración con LinkedIn API | Sistema en producción con conexión a internet |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --  
+El sistema recupera los datos del perfil de LinkedIn y los carga en el perfil del candidato. | Se verifica que los datos importados sean correctos y que la operación se complete en menos de 5 segundos.
+
+--
+
+| ID:RNF19 | Exportación de Datos | Versión | 1.0 |
+|----------|----------------------|---------|-----|
+| **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
+| Reclutador | Solicita exportar la lista de postulantes en CSV o PDF | Módulo de exportación de datos | Sistema en producción con conexión estable |
+
+**Respuesta** | **Medida de la Respuesta**
+-- | --  
+El sistema genera y descarga el archivo con la lista de postulantes. | Se verifica que los datos exportados sean correctos y que la descarga se inicie en menos de 5 segundos.
+
+
+
 
 
