@@ -45,7 +45,7 @@ Se activa automáticamente el servidor de respaldo y se redirige el tráfico. | 
 | ID:RNF05 | Usabilidad | Versión | 1.0 |
 |----------|----------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Un nuevo usuario quiere registrarse en la plataforma. | Un usuario intenta registrarse y completar su perfil. | Interfaz de usuario y flujo de registro. | Uso normal en la versión web y móvil. |
+| Un nuevo usuario quiere registrarse en la plataforma. | Un usuario intenta registrarse y completar su perfil. | Interfaz de usuario y flujo de registro. | Uso normal en la versión web . |
 
 **Respuesta** | **Medida de la Respuesta**
 -- | --
