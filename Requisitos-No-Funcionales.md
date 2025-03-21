@@ -4,10 +4,8 @@
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF01   | Cifrado de Datos Sensibles          | Las contraseñas deben almacenarse con bcrypt o un algoritmo equivalente. Todos los datos de usuario deben ser transmitidos a través de HTTPS con TLS 1.2 o superior. |
+
 | RNF02   | Autenticación y Autorización        | Implementación de doble autenticación (2FA) para administradores. Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
-| RNF03   | Protección Contra Ataques           | Se deben implementar firewalls y protección contra ataques DDoS. El sistema debe contar con protección contra inyección SQL, XSS y CSRF. |
-| RNF04   | Cumplimiento de Normativas         | El sistema debe cumplir con GDPR para protección de datos y ISO 27001 en seguridad de la información. Los usuarios deben poder solicitar la eliminación de sus datos personales. |
 
 ## Escalabilidad
 
