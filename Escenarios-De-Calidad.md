@@ -23,7 +23,7 @@ Se activa el balanceo de carga y se inician instancias adicionales de servidores
 | ID:RNF03 | Rendimiento | Versión | 1.0 |
 |----------|------------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Un usuario busca empleos utilizando múltiples filtros. | Se ejecutan 1000 consultas de búsqueda simultáneas. | Módulo de búsqueda y base de datos. | Condiciones normales con alta carga de consultas. |
+| Un usuario busca empleos utilizando múltiples filtros. | Se ejecutan 200 consultas de búsqueda simultáneas. | Módulo de búsqueda y base de datos. | Condiciones normales con alta carga de consultas. |
 
 **Respuesta** | **Medida de la Respuesta**
 -- | --
