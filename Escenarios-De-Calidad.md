@@ -56,7 +56,7 @@ El usuario completa el registro en menos de 2 minutos, con retroalimentación en
 | ID:RNF06 | Compatibilidad | Versión | 1.0 |
 |----------|---------------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
-| Un usuario accede desde un navegador o dispositivo móvil. | El usuario abre la plataforma en **Chrome, Safari y Firefox** desde distintos dispositivos. | Interfaz de usuario y diseño responsivo. | Acceso desde múltiples dispositivos y navegadores. |
+| Un usuario accede desde un navegador o dispositivo móvil. | El usuario abre la plataforma en Chrome (v120.0), Safari (v17.0) y Firefox (v119.0) desde distintos dispositivos. | Interfaz de usuario y diseño responsivo. | Acceso desde múltiples dispositivos y navegadores. |
 
 **Respuesta** | **Medida de la Respuesta**
 -- | --
