@@ -75,7 +75,7 @@ Se activa un modo de mantenimiento y se realiza rollback automático en caso de 
 
 --
 
-| ID:RNF8 | Integración con LinkedIn | Versión | 1.0 |
+| ID:RNF8 | Compatibilidad | Versión | 1.0 |
 |----------|--------------------------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Candidato | Selecciona la opción de importar su perfil desde LinkedIn | Módulo de integración con LinkedIn API | Sistema en producción con conexión a internet |
@@ -86,7 +86,7 @@ El sistema recupera los datos del perfil de LinkedIn y los carga en el perfil de
 
 --
 
-| ID:RNF9 | Exportación de Datos | Versión | 1.0 |
+| ID:RNF9 | Compatibilidad | Versión | 1.0 |
 |----------|----------------------|---------|-----|
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Reclutador | Solicita exportar la lista de postulantes en CSV o PDF | Módulo de exportación de datos | Sistema en producción con conexión estable |
