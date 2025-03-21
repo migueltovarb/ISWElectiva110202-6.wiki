@@ -4,7 +4,6 @@
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-
 | RNF02   | Autenticación y Autorización        | Implementación de doble autenticación (2FA) para administradores. Se debe utilizar JWT (JSON Web Token) o un sistema seguro de gestión de sesiones. |
 
 ## Escalabilidad
