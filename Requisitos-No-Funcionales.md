@@ -11,8 +11,6 @@
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
 | RNF05   | Escalabilidad Horizontal y Vertical | El sistema debe poder agregar más servidores en la nube en caso de aumento de usuarios. La arquitectura debe permitir balanceo de carga para distribuir tráfico. |
-| RNF06   | Optimización de Consultas          | Se debe implementar caching para consultas frecuentes (ejemplo: búsquedas de empleo). El uso de la base de datos debe optimizarse con índices y consultas eficientes. |
-| RNF07   | Microservicios                     | Si la carga crece, se debe dividir el sistema en microservicios para mejorar la escalabilidad. Cada módulo debe ser independiente y escalable según la demanda. |
 
 ## Rendimiento
 
