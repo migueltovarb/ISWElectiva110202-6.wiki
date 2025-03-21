@@ -31,8 +31,6 @@
 
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
-| RNF14   | Diseño Responsivo                   | La plataforma debe ser accesible desde móviles, tabletas y computadoras. |
-| RNF15   | Accesibilidad Web                   | Cumplimiento con WCAG 2.1 AA para accesibilidad. Soporte para lectores de pantalla y navegación por teclado. |
 | RNF16   | Interfaz Intuitiva                  | La interfaz debe permitir que un usuario nuevo entienda cómo registrarse y postularse en menos de 2 minutos. El flujo de postulación debe requerir menos de 3 clics desde la búsqueda de empleo hasta la postulación. |
 
 ## Compatibilidad
