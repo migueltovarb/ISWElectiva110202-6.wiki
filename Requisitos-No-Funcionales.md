@@ -13,6 +13,7 @@
 | **ID**  | **Requisito No Funcional**            | **Descripción** |
 |---------|--------------------------------------|----------------|
 | RNF02   | Escalabilidad Horizontal y Vertical | El sistema debe poder agregar más servidores en la nube en caso de aumento de usuarios. La arquitectura debe permitir balanceo de carga para distribuir tráfico. |
+| RNF10 | Cache de Datos | Implementación de cache para reducir el tiempo de respuesta en consultas repetitivas (ejemplo: Redis o Memcached).|
 
 ## Rendimiento
 
