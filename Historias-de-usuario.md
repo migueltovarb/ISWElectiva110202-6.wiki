@@ -6,7 +6,6 @@
 | [HU004](https://github.com/migueltovarb/ISWElectiva110202-6/issues/4) | Recuperación de Contraseña |
 | [HU005](https://github.com/migueltovarb/ISWElectiva110202-6/issues/5) | Creación de Perfil de Empresa |
 | [HU006](https://github.com/migueltovarb/ISWElectiva110202-6/issues/6) | Creación de Perfil de Candidato |
-| [HU007](https://github.com/migueltovarb/ISWElectiva110202-6/issues/7) | Subir Currículum  |
 | [HU008](https://github.com/migueltovarb/ISWElectiva110202-6/issues/8) | Publicación de Oferta de Empleo |
 | [HU009](https://github.com/migueltovarb/ISWElectiva110202-6/issues/9) | Edición de Oferta de Empleo |
 | [HU010](https://github.com/migueltovarb/ISWElectiva110202-6/issues/10)| Eliminación de Oferta de Empleo |
